@@ -1,3 +1,15 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+
+body {
+    --headerFont: "Fira Sans";
+    --bodyFont: "Fira Sans";
+    --codeFont: "Fira Code";
+    --titleFont: "Fira Code"; // because why not, pls don't make me suffer to find another secret variable because of quartz theme...
+
+    // Now for the "quartz theme special kid syndrome"
+    --font-interface-theme: "Fira Sans";
+    --font-text-theme: "Fira Sans";
+    --font-monospace: "Fira Code";
+}
