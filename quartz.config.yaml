@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: fg-xd.github.io/rivals
+  baseUrl: rivals.fgxd.int.yt
   ignorePatterns:
     - private
     - templates
