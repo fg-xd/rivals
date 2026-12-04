@@ -1,6 +1,7 @@
 ---
 title: Welcome
 ---
+![[icon.png|icon by *me*]]
 **Welcome** to my Rivals Knowledge Garden :)
 
 Here I'm probably gonna put all things I know about Rivals!
