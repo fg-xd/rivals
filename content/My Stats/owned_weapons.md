@@ -35,7 +35,7 @@ Weapons I own in Rivals:
 | War Horn                   | none            | Utility   | Yes      |
 # Wishlist/Saving Up For
 
-| Weapon | Type      | Saving Up For | Cost     |
-| ------ | --------- | ------------- | -------- |
-| Medkit | Utility   | Yes           | 300 keys |
-| Exogun | Secondary | No            | 350 keys |
+| Weapon | Type      | Saving Up For | Cost     | Note?               |
+| ------ | --------- | ------------- | -------- | ------------------- |
+| Medkit | Utility   | Yes           | 300 keys | just 5 keys away 🥹 |
+| Exogun | Secondary | No            | 350 keys | N/A                 |
