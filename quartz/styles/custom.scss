@@ -3,13 +3,13 @@
 // put your custom CSS here!
 
 body {
-    --headerFont: "Fira Sans";
-    --bodyFont: "Fira Sans";
-    --codeFont: "Fira Code";
-    --titleFont: "Fira Code"; // because why not, pls don't make me suffer to find another secret variable because of quartz theme...
+    --headerFont: "Ubuntu";
+    --bodyFont: "Ubuntu";
+    --codeFont: "JetBrains Mono";
+    --titleFont: "JetBrains Mono"; // because why not, pls don't make me suffer to find another secret variable because of quartz theme...
 
     // Now for the "quartz theme special kid syndrome"
-    --font-interface-theme: "Fira Sans";
-    --font-text-theme: "Fira Sans";
-    --font-monospace: "Fira Code";
+    --font-interface-theme: "Ubuntu";
+    --font-text-theme: "Ubuntu";
+    --font-monospace: "JetBrains Mono";
 }

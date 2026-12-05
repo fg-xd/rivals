@@ -16,10 +16,10 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      title: Fira Code
-      header: Fira Sans
-      body: Fira Sans
-      code: Fira Code
+      title: JetBrains Mono
+      header: Ubuntu
+      body: Ubuntu
+      code: JetBrains Mono
     colors:
       lightMode:
         light: "#faf8f8"
