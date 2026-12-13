@@ -6,7 +6,7 @@ My Stats in Rivals!
 | Field   | Data      |
 | ------- | --------- |
 | Level   | 109       |
-| Keys    | 295       |
+| Keys    | 18        |
 | Club In | Abuashera |
 
 ---

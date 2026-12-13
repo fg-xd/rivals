@@ -16,10 +16,10 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      title: JetBrains Mono
-      header: Ubuntu
-      body: Ubuntu
-      code: JetBrains Mono
+      title: IBM Plex Sans
+      header: IBM Plex Serif
+      body: IBM Plex Serif
+      code: Lilex
     colors:
       lightMode:
         light: "#faf8f8"

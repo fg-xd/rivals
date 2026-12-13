@@ -10,3 +10,5 @@ Here I'm probably gonna put all things I know about Rivals!
 # Contact Me(?)
 Roblox Username: `JustFunnyguyfr`
 Display Name: `Abuashera`
+Discord Username: `__fg_xd`
+Discord Display name: `__fg_xd`
